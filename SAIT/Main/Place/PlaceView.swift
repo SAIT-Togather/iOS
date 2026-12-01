@@ -13,6 +13,7 @@ struct PlaceView: View {
     
     @State private var showsLikedOnly = false
     @State private var selectedStatus: PlaceStatus? = nil
+    @State private var selectedCategory: PlaceCategory? = nil
     
     // MARK: - Body
     
@@ -42,6 +43,12 @@ struct PlaceView: View {
                     
                     PlaceStatusFilterView(
                         selectedStatus: $selectedStatus
+                    )
+                    
+                    // MARK: - Category Filter
+                    
+                    PlaceCategoryFilterView(
+                        selectedCategory: $selectedCategory
                     )
                     
                 }

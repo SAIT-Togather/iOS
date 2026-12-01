@@ -41,6 +41,9 @@
 		D3A2716D30B5BA93002B4051 /* ScheduleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A2716C30B5BA93002B4051 /* ScheduleStore.swift */; };
 		D3A89C7E30BDB4D200892969 /* PlaceStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A89C7D30BDB4D200892969 /* PlaceStatus.swift */; };
 		D3A89C8030BDB7E100892969 /* PlaceStatusFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A89C7F30BDB7E100892969 /* PlaceStatusFilterView.swift */; };
+		D3A89C8230BDC3BB00892969 /* PlaceCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A89C8130BDC3BB00892969 /* PlaceCategory.swift */; };
+		D3A89C8430BDC4AA00892969 /* PlaceCategoryFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A89C8330BDC4AA00892969 /* PlaceCategoryFilterView.swift */; };
+		D3A89C8630BEFDFC00892969 /* CouplePlace.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A89C8530BEFDFC00892969 /* CouplePlace.swift */; };
 		D3AF165530A88CD90042389E /* CoupleSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3AF165430A88CD90042389E /* CoupleSchedule.swift */; };
 		D3AF165730A898A10042389E /* CoupleMemory.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3AF165630A898A10042389E /* CoupleMemory.swift */; };
 		D3AF165A30A89DF60042389E /* SAITCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3AF165930A89DF60042389E /* SAITCard.swift */; };
@@ -106,6 +109,9 @@
 		D3A2716C30B5BA93002B4051 /* ScheduleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleStore.swift; sourceTree = "<group>"; };
 		D3A89C7D30BDB4D200892969 /* PlaceStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceStatus.swift; sourceTree = "<group>"; };
 		D3A89C7F30BDB7E100892969 /* PlaceStatusFilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceStatusFilterView.swift; sourceTree = "<group>"; };
+		D3A89C8130BDC3BB00892969 /* PlaceCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceCategory.swift; sourceTree = "<group>"; };
+		D3A89C8330BDC4AA00892969 /* PlaceCategoryFilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceCategoryFilterView.swift; sourceTree = "<group>"; };
+		D3A89C8530BEFDFC00892969 /* CouplePlace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CouplePlace.swift; sourceTree = "<group>"; };
 		D3AF165430A88CD90042389E /* CoupleSchedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoupleSchedule.swift; sourceTree = "<group>"; };
 		D3AF165630A898A10042389E /* CoupleMemory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoupleMemory.swift; sourceTree = "<group>"; };
 		D3AF165930A89DF60042389E /* SAITCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SAITCard.swift; sourceTree = "<group>"; };
@@ -207,6 +213,7 @@
 			children = (
 				D312887630BB3ADA003A51A0 /* PlaceHeaderView.swift */,
 				D3A89C7F30BDB7E100892969 /* PlaceStatusFilterView.swift */,
+				D3A89C8330BDC4AA00892969 /* PlaceCategoryFilterView.swift */,
 			);
 			path = PlaceComponents;
 			sourceTree = "<group>";
@@ -281,6 +288,8 @@
 				D312886530BADDD1003A51A0 /* MemoryPhoto.swift */,
 				D312887130BB2044003A51A0 /* MemoryEditingPhoto.swift */,
 				D3A89C7D30BDB4D200892969 /* PlaceStatus.swift */,
+				D3A89C8130BDC3BB00892969 /* PlaceCategory.swift */,
+				D3A89C8530BEFDFC00892969 /* CouplePlace.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -498,6 +507,7 @@
 				D3EB37033001265C00182A0E /* LoginViewController.swift in Sources */,
 				D3EB370930013C5E00182A0E /* FindPasswordViewController.swift in Sources */,
 				D3AF167630A9B83D0042389E /* CalendarMockData.swift in Sources */,
+				D3A89C8230BDC3BB00892969 /* PlaceCategory.swift in Sources */,
 				D32F6BA030B86A7900F58797 /* MemoryCardView.swift in Sources */,
 				D320AD0730A5E90A00AA0A95 /* MainTabView.swift in Sources */,
 				D320AD0B30A5E94E00AA0A95 /* CalendarView.swift in Sources */,
@@ -511,12 +521,14 @@
 				D3AF166530A8A4780042389E /* HomeHeaderView.swift in Sources */,
 				D312886630BADDD1003A51A0 /* MemoryPhoto.swift in Sources */,
 				D3AF166B30A8A7CD0042389E /* HomeMockData.swift in Sources */,
+				D3A89C8630BEFDFC00892969 /* CouplePlace.swift in Sources */,
 				D3A89C7E30BDB4D200892969 /* PlaceStatus.swift in Sources */,
 				D3AF167030A99A890042389E /* CalendarCalculator.swift in Sources */,
 				D3AF166330A8A3CA0042389E /* RecentMemoriesView.swift in Sources */,
 				D3A2716D30B5BA93002B4051 /* ScheduleStore.swift in Sources */,
 				D320AD1130A5E97D00AA0A95 /* MyPageView.swift in Sources */,
 				D37D7703303DE11A006F67A6 /* Util.swift in Sources */,
+				D3A89C8430BDC4AA00892969 /* PlaceCategoryFilterView.swift in Sources */,
 				D3EB36F93001215900182A0E /* SceneDelegate.swift in Sources */,
 				D320AD0930A5E93F00AA0A95 /* HomeView.swift in Sources */,
 				D320AD0F30A5E96F00AA0A95 /* PlaceView.swift in Sources */,
