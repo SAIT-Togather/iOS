@@ -20,6 +20,10 @@ struct MainTabView: View {
         memories: MemoryMockData.memories
     )
     
+    @StateObject private var placeStore = PlaceStore(
+        places: PlaceMockData.places
+    )
+    
     var body: some View {
         TabView(selection: $selectedTab) {
             
@@ -60,6 +64,7 @@ struct MainTabView: View {
         .tint(SAITColors.primary)
         .environmentObject(scheduleStore)
         .environmentObject(memoryStore)
+        .environmentObject(placeStore)
     }
 }
 

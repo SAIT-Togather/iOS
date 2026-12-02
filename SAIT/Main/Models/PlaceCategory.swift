@@ -36,4 +36,21 @@ enum PlaceCategory: String, CaseIterable, Identifiable {
         }
     }
     
+    // MARK: - Icon
+    
+    var iconName: String {
+        switch self {
+        case .cafe:
+            return "cup.and.saucer"
+        case .restaurant:
+            return "fork.knife"
+        case .park:
+            return "tree"
+        case .tourism:
+            return "camera"
+        case .other:
+            return "mappin.circle"
+        }
+    }
+    
 }

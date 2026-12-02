@@ -38,7 +38,7 @@ struct PlaceCategoryFilterView: View {
                     ForEach(PlaceCategory.allCases) { category in
                         categoryButton(
                             title: category.title,
-                            icon: iconName(for: category),
+                            icon: category.iconName,
                             category: category
                         )
                     }

@@ -9,6 +9,10 @@ import SwiftUI
 
 struct PlaceView: View {
     
+    // MARK: - Environment
+    
+    @EnvironmentObject private var placeStore: PlaceStore
+    
     // MARK: - State
     
     @State private var showsLikedOnly = false
@@ -51,6 +55,15 @@ struct PlaceView: View {
                         selectedCategory: $selectedCategory
                     )
                     
+                    // MARK: - Place List
+                    
+                    PlaceListView(
+                        places: filteredPlaces,
+                        onToggleLike: { id in
+                            placeStore.toggleLike(id: id)
+                        }
+                    )
+                    
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.horizontal, 20)
@@ -62,8 +75,30 @@ struct PlaceView: View {
     
 }
 
+// MARK: - Computed Properties
+
+private extension PlaceView {
+    
+    var filteredPlaces: [CouplePlace] {
+        placeStore.places.filter { place in
+            
+            let matchesLike = !showsLikedOnly || place.isLiked
+            
+            let matchesStatus = selectedStatus == nil || place.status == selectedStatus
+            
+            let matchesCategory = selectedCategory == nil || place.category == selectedCategory
+            
+            return matchesLike && matchesStatus && matchesCategory
+        }
+    }
+    
+}
+
 // MARK: - Preview
 
 #Preview {
     PlaceView()
+        .environmentObject(
+            PlaceStore(places: PlaceMockData.places)
+        )
 }
