@@ -18,6 +18,7 @@ struct PlaceView: View {
     @State private var showsLikedOnly = false
     @State private var selectedStatus: PlaceStatus? = nil
     @State private var selectedCategory: PlaceCategory? = nil
+    @State private var isShowingAddPlaceSheet = false
     
     // MARK: - Body
     
@@ -39,7 +40,7 @@ struct PlaceView: View {
                     PlaceHeaderView(
                         showsLikedOnly: $showsLikedOnly,
                         onAddPlace: {
-                            // TODO: 장소 추가 화면 연결
+                            isShowingAddPlaceSheet = true
                         }
                     )
                     
@@ -71,6 +72,11 @@ struct PlaceView: View {
                 .padding(.top, 16)
                 .padding(.bottom, 32)
             }
+        }
+        .sheet(isPresented: $isShowingAddPlaceSheet) {
+            AddPlaceSheet()
+                .presentationDetents([.large])
+                .presentationDragIndicator(.visible)
         }
     }
     
