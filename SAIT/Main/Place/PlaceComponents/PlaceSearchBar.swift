@@ -13,6 +13,8 @@ struct PlaceSearchBar: View {
     
     @Binding var searchText: String
     
+    var isLoading: Bool = false
+    
     let onSearch: () -> Void
     
     // MARK: - Focus
@@ -28,7 +30,7 @@ struct PlaceSearchBar: View {
     }
     
     private var canSearch: Bool {
-        !trimmedSearchText.isEmpty
+        !trimmedSearchText.isEmpty && !isLoading
     }
     
     // MARK: - Body
@@ -36,6 +38,7 @@ struct PlaceSearchBar: View {
     var body: some View {
         HStack(spacing: 8) {
             searchField
+                .disabled(isLoading)
             
             searchButton
         }
