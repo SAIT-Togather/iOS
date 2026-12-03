@@ -13,6 +13,8 @@ struct PlaceListView: View {
     
     let places: [CouplePlace]
     
+    let hasSavedPlaces: Bool
+    
     let onToggleLike: (UUID) -> Void
     
     // MARK: - Body
@@ -26,15 +28,25 @@ struct PlaceListView: View {
             
             // MARK: - Place List
             
-            LazyVStack(spacing: 12) {
-                ForEach(places) { place in
-                    PlaceRowView(
-                        place: place,
-                        onToggleLike: {
-                            onToggleLike(place.id)
-                        }
-                    )
+            if places.isEmpty {
+                
+                PlaceEmptyView(
+                    hasSavedPlaces: hasSavedPlaces
+                )
+                
+            } else {
+                
+                LazyVStack(spacing: 12) {
+                    ForEach(places) { place in
+                        PlaceRowView(
+                            place: place,
+                            onToggleLike: {
+                                onToggleLike(place.id)
+                            }
+                        )
+                    }
                 }
+                
             }
             
         }
@@ -71,6 +83,7 @@ private extension PlaceListView {
         ScrollView {
             PlaceListView(
                 places: PlaceMockData.places,
+                hasSavedPlaces: true,
                 onToggleLike: { id in
                     print("좋아요 버튼 선택: \(id)")
                 }

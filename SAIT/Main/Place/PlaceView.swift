@@ -59,6 +59,7 @@ struct PlaceView: View {
                     
                     PlaceListView(
                         places: filteredPlaces,
+                        hasSavedPlaces: !placeStore.places.isEmpty,
                         onToggleLike: { id in
                             placeStore.toggleLike(id: id)
                         }
